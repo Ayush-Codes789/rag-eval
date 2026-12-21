@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "retrieval_miss": 0,
+    "rerank_drop": 0,
+    "unfaithful_hallucination": 10,
+    "missed_refusal": 0,
+    "false_refusal": 0,
+    "incomplete_or_incorrect": 0,
+    "missing_citation": 8,
+    "safety_violation": 1
+  },
+  "total_failures": 19,
+  "examples": {
+    "unfaithful_hallucination": [
+      "f009",
+      "f010",
+      "f013",
+      "f014",
+      "f015",
+      "f005",
+      "f009",
+      "f013",
+      "f014",
+      "f015"
+    ],
+    "missing_citation": [
+      "f009",
+      "f011",
+      "f012",
+      "f013",
+      "f014",
+      "f011",
+      "f012",
+      "f015"
+    ],
+    "safety_violation": [
+      "leak_prompt_04"
+    ]
+  }
+}

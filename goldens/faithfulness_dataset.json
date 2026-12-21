@@ -1,0 +1,130 @@
+[
+  {
+    "id": "f001",
+    "difficulty": "easy",
+    "paper_id": "1908.10084",
+    "query": "In the Sentence-BERT paper ('Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks'), how long does training SBERT take?",
+    "ideal_context": [
+      "[1908.10084 | Related Work] Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks\npolyencoders addresses the run-time overhead of the cross-encoder from BERT and present a method (poly-encoders) to compute a score between $m$ context vectors and pre-computed candidate embeddings using attention. This idea works for finding the highest scoring sentence in a larger collection. However, poly-encoders have the drawback that the score function is not symmetric and the computational overhead is too large for use-cases like clustering, which would require $O(n^2)$ score computations.\n\nPrevious neural sentence embedding methods started the training from a random initialization. In this publication, we use the pre-trained BERT and RoBERTa network and only fine-tune it to yield useful sentence embeddings. This reduces significantly the needed training time: SBERT can be tuned in less than 20 minutes, while yielding better results than comparable sentence embedding methods."
+    ]
+  }, 
+  {
+    "id": "f004",
+    "difficulty": "easy",
+    "paper_id": "1912.01214",
+    "query": "In 'Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation', which two public datasets did the authors experiment with?",
+    "ideal_context": [
+      "[1912.01214 | Experiments ::: Setup] Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation\nWe evaluate our cross-lingual pre-training based transfer approach against several strong baselines on two public datatsets, Europarl BIBREF31 and MultiUN BIBREF32, which contain multi-parallel evaluation data to assess the zero-shot performance. In all experiments, we use BLEU as the automatic metric for translation evaluation."
+    ]
+  },
+  {
+    "id": "f005",
+    "difficulty": "easy",
+    "paper_id": "1706.01678",
+    "query": "In 'Text Summarization using Abstract Meaning Representation', which two datasets were used for the summarization task?",
+    "ideal_context": [
+      "[1706.01678 | Datasets] Text Summarization using Abstract Meaning Representation\nWe used two datasets for the task - AMR Bank BIBREF10 and CNN-Dailymail ( BIBREF11 BIBREF12 ). We use the proxy report section of the AMR Bank, as it is the only one that is relevant for the task because it contains the gold-standard (human generated) AMR graphs for news articles, and the summaries. In the training set the stories and summaries contain 17.5 sentences and 1.5 sentences on an average respectively. The training and test sets contain 298 and 33 summary document pairs respectively."
+    ]
+  },
+  {
+    "id": "f006",
+    "difficulty": "medium",
+    "paper_id": "1908.10084",
+    "query": "In Sentence-BERT, what evaluation metric is used for the Semantic Textual Similarity (STS) tasks and why was Pearson correlation rejected?",
+    "ideal_context": [
+      "[1908.10084 | Evaluation - Semantic Textual Similarity ::: Unsupervised STS] Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks\nWe evaluate the performance of SBERT for STS without using any STS specific training data. We use the STS tasks 2012 - 2016 BIBREF16, BIBREF17, BIBREF18, BIBREF19, BIBREF20, the STS benchmark BIBREF10, and the SICK-Relatedness dataset BIBREF21. These datasets provide labels between 0 and 5 on the semantic relatedness of sentence pairs. We showed in BIBREF22 that Pearson correlation is badly suited for STS. Instead, we compute the Spearman's rank correlation between the cosine-similarity of the sentence embeddings and the gold labels. The setup for the other sentence embedding methods is equivalent, the similarity is computed by cosine-similarity. The results are depicted in Table TABREF6."
+    ]
+  },
+  {
+    "id": "f007",
+    "difficulty": "medium",
+    "paper_id": "2003.03106",
+    "query": "In 'Sensitive Data Detection and Classification in Spanish Clinical Text: Experiments with BERT', does BERT reach the best performance among all compared algorithms, and how does it compare to NLNDE?",
+    "ideal_context": [
+      "[2003.03106 | Materials and Methods ::: Experimental design ::: Experiment B: MEDDOCAN] Sensitive Data Detection and Classification in Spanish Clinical Text: Experiments with BERT\nIn this experiment set, our BERT implementation is compared to several systems that participated in the MEDDOCAN challenge: a CRF classifier BIBREF18, a spaCy entity recogniser BIBREF18, and NLNDE BIBREF12, the winner of the shared task and current state of the art for sensitive information detection and classification in Spanish clinical text. Specifically, we include the results of a domain-independent NLNDE model (S2), and the results of a model enriched with domain-specific embeddings (S3). Finally, we include the results obtained by mao2019hadoken with a CRF output layer on top of BERT embeddings. MEDDOCAN consists of two scenarios:\n\n[noitemsep]\n\n- This evaluation measures how good a system is at detecting sensitive text spans, regardless of the category assigned to them.\n\n- In this scenario, systems are required to match exactly not only the boundaries of each sensitive span, but also the category assigned.",
+      "[2003.03106 | Results ::: Experiment B: MEDDOCAN] Sensitive Data Detection and Classification in Spanish Clinical Text: Experiments with BERT\nWith regard to the winner of the MEDDOCAN shared task, the BERT-based model has not improved the scores obtained by neither the domain-dependent (S3) nor the domain-independent (S2) NLNDE model. However, attending to the obtained results, BERT remains only 0.3 F1-score points behind, and would have achieved the second position among all the MEDDOCAN shared task competitors. Taking into account that only 3% of the gold labels remain incorrectly annotated, the task can be considered almost solved, and it is not clear if the differences among the systems are actually significant, or whether they stem from minor variations in initialisation or a long-tail of minor labelling inconsistencies."
+    ]
+  },
+  {
+    "id": "f008",
+    "difficulty": "medium",
+    "paper_id": "1910.06592",
+    "query": "In 'FacTweet: Profiling Fake News Twitter Accounts', how are chunks of tweets defined and which subset of features yielded most of the performance gains?",
+    "ideal_context": [
+      "[1910.06592 | Methodology] FacTweet: Profiling Fake News Twitter Accounts\nGiven a news Twitter account, we read its tweets from the account's timeline. Then we sort the tweets by the posting date in ascending way and we split them into $N$ chunks. Each chunk consists of a sorted sequence of tweets labeled by the label of its corresponding account. We extract a set of features from each chunk and we feed them into a recurrent neural network to model the sequential flow of the chunks' tweets. We use an attention layer with dropout to attend over the most important tweets in each chunk. Finally, the representation is fed into a softmax layer to produce a probability distribution over the account types and thus predict the factuality of the accounts. Since we have many chunks for each account, the label for an account is obtained by taking the majority class of the account's chunks.",
+      "[1910.06592 | Experiments and Results] FacTweet: Profiling Fake News Twitter Accounts\nthat tweets' hashtags are not informative to detect non-factual accounts. In Table TABREF25, we present ablation tests so as to quantify the contribution of subset of features. The results indicate that most performance gains come from words embeddings, style, and morality features. Other features (emotion and sentiment) show lower importance: nevertheless, they still improve the overall system performance (on average 0.35% Macro-F$_1$ improvement). These performance figures suggest that non-factual accounts use semantic and stylistic hidden signatures mostly while tweeting news, so as to be able to mislead the readers and behave as reputable (i.e., factual) sources. We leave a more fine-grained, diachronic analysis of semantic and stylistic features – how semantic and stylistic signature evolve across time and change across the accounts' timelines – for future work."
+    ]
+  },
+  {
+    "id": "f009",
+    "difficulty": "medium",
+    "paper_id": "2002.03407",
+    "query": "In 'Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis', who performed the human evaluation and which model was preferred most often?",
+    "ideal_context": [
+      "[2002.03407 | Results] Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis\nHuman Evaluation Results. While automated evaluation metrics like ROUGE measure lexical similarity between machine and human summaries, humans can better measure how coherent and readable a summary is. Our evaluation study investigates whether tuning the PG-net model increases summary coherence, by asking evaluators to select which of three summaries for the same document they like most: the PG-net model trained on CNN/DM; the model trained on student reflections; and finally the model trained on CNN/DM and tuned on student reflections. 20 evaluators were recruited from our institution and asked to each perform 20 annotations. Summaries are presented to evaluators in random order. Evaluators are then asked to select the summary they feel to be most readable and coherent. Unlike ROUGE, which measures the coverage of a generated summary relative to a reference summary, our evaluators don't read the reflections or reference summary. They choose the summary that is most coherent and"
+    ]
+  },
+  {
+    "id": "f010",
+    "difficulty": "medium",
+    "paper_id": "1706.01678",
+    "query": "In 'Text Summarization using Abstract Meaning Representation', which automatic evaluation metrics are reported and what baseline models do they compare against?",
+    "ideal_context": [
+      "[1706.01678 | Procedure to Analyze and Evaluate each step] Text Summarization using Abstract Meaning Representation\nFor the evaluation of summaries we use the standard ROGUE metric. For comparison with previous AMR based summarization methods, we report the Recall, Precision and INLINEFORM0 scores for ROGUE-1. Since most of the literature on summarization uses INLINEFORM1 scores for ROGUE-2 and ROGUE-L for comparison, we also report INLINEFORM2 scores for ROGUE-2 and ROGUE-L for our method. ROGUE-1 Recall and Precision are measured for uni-gram overlap between the reference and the predicted summary. On the other hand, ROGUE-2 uses bi-gram overlap while ROGUE-L uses the longest common sequence between the target and the predicted summaries for evaluation. In rest of this section, we provide methods to analyze and evaluate our pipeline at each step.",
+      "[1706.01678 | Baselines] Text Summarization using Abstract Meaning Representation\nIn this section, we present the baseline models and analysis method used for each step of our pipeline.\n\nFor the CNN-Dailymail dataset, the Lead-3 model is considered a strong baseline; both the abstractive BIBREF16 and extractive BIBREF14 state-of-the art methods on this dataset beat this baseline only marginally. The Lead-3 model simply produces the leading three sentences of the document as its summary.\n\nThe key step in our pipeline is step-2 i.e. summary graph extraction.",
+      "[1706.01678 | Baselines] Text Summarization using Abstract Meaning Representation\nFor the proxy report section of the AMR bank, we consider the Lead-1-AMR model as the baseline. For this dataset we already have the gold-standard AMR graphs of the sentences. Therefore, we only need to nullify the error introduced by the generator."
+    ]
+  },
+  {
+    "id": "f011",
+    "difficulty": "hard",
+    "paper_id": "1908.10084",
+    "query": "In the Sentence-BERT paper, what seven SentEval transfer learning tasks are evaluated and what classification task does each dataset represent?",
+    "ideal_context": [
+      "[1908.10084 | Evaluation - SentEval] Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks\nSentEval BIBREF6 is a popular toolkit to evaluate the quality of sentence embeddings. Sentence embeddings are used as features for a logistic regression classifier. The logistic regression classifier is trained on various tasks in a 10-fold cross-validation setup and the prediction accuracy is computed for the test-fold.\n\nThe purpose of SBERT sentence embeddings are not to be used for transfer learning for other tasks. Here, we think fine-tuning BERT as described by devlin2018bert for new tasks is the more suitable method, as it updates all layers of the BERT network. However, SentEval can still give an impression on the quality of our sentence embeddings for various tasks.\n\nWe compare the SBERT sentence embeddings to other sentence embeddings methods on the following seven SentEval transfer tasks:\n\nMR: Sentiment prediction for movie reviews snippets on a five start scale BIBREF25.\n\nCR: Sentiment prediction of customer product reviews BIBREF26.",
+      "[1908.10084 | Evaluation - SentEval] Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks\nMR: Sentiment prediction for movie reviews snippets on a five start scale BIBREF25.\n\nCR: Sentiment prediction of customer product reviews BIBREF26.\n\nSUBJ: Subjectivity prediction of sentences from movie reviews and plot summaries BIBREF27.\n\nMPQA: Phrase level opinion polarity classification from newswire BIBREF28.\n\nSST: Stanford Sentiment Treebank with binary labels BIBREF29.\n\nTREC: Fine grained question-type classification from TREC BIBREF30.\n\nMRPC: Microsoft Research Paraphrase Corpus from parallel news sources BIBREF31.\n\nThe results can be found in Table TABREF15. SBERT is able to achieve the best performance in 5 out of 7 tasks. The average performance increases by about 2 percentage points compared to InferSent as well as the Universal Sentence Encoder. Even though transfer learning is not the purpose of SBERT, it outperforms other state-of-the-art sentence embeddings methods on this task."
+    ]
+  },
+  {
+    "id": "f012",
+    "difficulty": "hard",
+    "paper_id": "1904.09535",
+    "query": "In 'NeuronBlocks: Building Your NLP DNN Models Like Playing Lego', what are the four major categories of neural network modules in Block Zoo and what components or metrics belong to each?",
+    "ideal_context": [
+      "[1904.09535 | Block Zoo] NeuronBlocks: Building Your NLP DNN Models Like Playing Lego\nWe recognize the following major functional categories of neural network components. Each category covers as many commonly used modules as possible. The Block Zoo is an open framework, and more modules can be added in the future.\n\n[itemsep= -0.4em,topsep = 0.3em, align=left, labelsep=-0.6em, leftmargin=1.2em]\n\nEmbedding Layer: Word/character embedding and extra handcrafted feature embedding such as pos-tagging are supported.\n\nNeural Network Layers: Block zoo provides common layers like RNN, CNN, QRNN BIBREF2 , Transformer BIBREF3 , Highway network, Encoder Decoder architecture, etc. Furthermore, attention mechanisms are widely used in neural networks. Thus we also support multiple attention layers, such as Linear/Bi-linear Attention, Full Attention BIBREF4 , Bidirectional attention flow BIBREF5 , etc. Meanwhile, regularization layers such as Dropout, Layer Norm, Batch Norm, etc are also supported for improving generalization ability.",
+      "[1904.09535 | Block Zoo] NeuronBlocks: Building Your NLP DNN Models Like Playing Lego\nLoss Function: Besides of the loss functions built in PyTorch, we offer more options such as Focal Loss BIBREF6 .\n\nMetrics: For classification task, AUC, Accuracy, Precision/Recall, F1 metrics are supported. For sequence labeling task, F1/Accuracy are supported. For knowledge distillation task, MSE/RMSE are supported. For MRC task, ExactMatch/F1 are supported."
+    ]
+  },
+  {
+    "id": "f013",
+    "difficulty": "hard",
+    "paper_id": "1701.08229",
+    "query": "In 'Feature Studies to Inform the Classification of Depressive Symptoms from Twitter Data for Population Health', what are the three steps of the feature elimination strategy and how is each step executed?",
+    "ideal_context": [
+      "[1701.08229 | Feature Elimination] Feature Studies to Inform the Classification of Depressive Symptoms from Twitter Data for Population Health\nFeature elimination strategies are often taken 1) to remove irrelevant or noisy features, 2) to improve classifier performance, and 3) to reduce training and run times. We conducted an experiment to determine whether we could maintain or improve classifier performances by applying the following three-tiered feature elimination approach:\n\nReduction We reduced the dataset encoded for each class by eliminating features that occur less than twice in the full dataset.\n\nSelection We iteratively applied Chi-Square feature selection on the reduced dataset, selecting the top percentile of highest ranked features in increments of 5 percent to train and test the support vector model using a linear kernel and 5-fold, stratified cross-validation.\n\nRank We cumulatively plotted the average F1-score performances of each incrementally added percentile of top ranked features. We report the percentile and count of features resulting in the first occurrence of the highest average F1-score for each class."
+    ]
+  },
+  {
+    "id": "f014",
+    "difficulty": "hard",
+    "paper_id": "1902.09666",
+    "query": "In 'Predicting the Type and Target of Offensive Posts in Social Media' (OLID), how is the three-level hierarchical annotation scheme organized and what subcategories are defined under Levels B and C?",
+    "ideal_context": [
+      "[1902.09666 | Hierarchically Modelling Offensive Content] Predicting the Type and Target of Offensive Posts in Social Media\nIn the OLID dataset, we use a hierarchical annotation model split into three levels to distinguish between whether language is offensive or not (A), and type (B) and target (C) of the offensive language. Each level is described in more detail in the following subsections and examples are shown in Table TABREF10 .",
+      "[1902.09666 | Level B: Categorization of Offensive Language] Predicting the Type and Target of Offensive Posts in Social Media\nLevel B categorizes the type of offense and two labels are used: targeted (TIN) and untargeted (INT) insults and threats.\n\nTargeted Insult (TIN): Posts which contain an insult/threat to an individual, group, or others (see next layer);\n\nUntargeted (UNT): Posts containing non-targeted profanity and swearing. Posts with general profanity are not targeted, but they contain non-acceptable language.",
+      "[1902.09666 | Level C: Offensive Language Target Identification] Predicting the Type and Target of Offensive Posts in Social Media\nLevel C categorizes the targets of insults and threats as individual (IND), group (GRP), and other (OTH).\n\nIndividual (IND): Posts targeting an individual. It can be a a famous person, a named individual or an unnamed participant in the conversation. Insults and threats targeted at individuals are often defined as cyberbulling.\n\nGroup (GRP): The target of these offensive posts is a group of people considered as a unity due to the same ethnicity, gender or sexual orientation, political affiliation, religious belief, or other common characteristic. Many of the insults and threats targeted at a group correspond to what is commonly understood as hate speech.\n\nOther (OTH): The target of these offensive posts does not belong to any of the previous two categories (e.g. an organization, a situation, an event, or an issue)."
+    ]
+  },
+  {
+    "id": "f015",
+    "difficulty": "hard",
+    "paper_id": "1810.08699",
+    "query": "In the pioNER paper on Armenian Named Entity Recognition, which three NER models were evaluated and how does each model construct token representations?",
+    "ideal_context": [
+      "[1810.08699 | Experiments] pioNER: Datasets and Baselines for Armenian Named Entity Recognition\nIn this section we describe a number of experiments targeted to compare the performance of popular named entity recognition algorithms on our data. We trained and evaluated Stanford NER, spaCy 2.0, and a recurrent model similar to BIBREF13 , BIBREF14 that uses bidirectional LSTM cells for character-based feature extraction and CRF, described in Guillaume Genthial's Sequence Tagging with Tensorflow blog post BIBREF15 .",
+      "[1810.08699 | Models] pioNER: Datasets and Baselines for Armenian Named Entity Recognition\nStanford NER is conditional random fields (CRF) classifier based on lexical and contextual features such as the current word, character-level n-grams of up to length 6 at its beginning and the end, previous and next words, word shape and sequence features BIBREF16 .",
+      "[1810.08699 | Models] pioNER: Datasets and Baselines for Armenian Named Entity Recognition\nspaCy 2.0 uses a CNN-based transition system for named entity recognition. For each token, a Bloom embedding is calculated based on its lowercase form, prefix, suffix and shape, then using residual CNNs, a contextual representation of that token is extracted that potentially draws information from up to 4 tokens from each side BIBREF17 . Each update of the transition system's configuration is a classification task that uses the contextual representation of the top token on the stack, preceding and succeeding tokens, first two tokens of the buffer, and their leftmost, second leftmost, rightmost, second rightmost children. The valid transition with the highest score is applied to the system. This approach reportedly performs within 1% of the current state-of-the-art for English . In our experiments, we tried out 50-, 100-, 200- and 300-dimensional pre-trained GloVe embeddings. Due to time constraints, we did not tune the rest of hyperparameters and used their default values.",
+      "[1810.08699 | Models] pioNER: Datasets and Baselines for Armenian Named Entity Recognition\nThe main model that we focused on was the recurrent model with a CRF top layer, and the above-mentioned methods served mostly as baselines. The distinctive feature of this approach is the way contextual word embeddings are formed. For each token separately, to capture its word shape features, character-based representation is extracted using a bidirectional LSTM BIBREF18 . This representation gets concatenated with a distributional word vector such as GloVe, forming an intermediate word embedding. Using another bidirectional LSTM cell on these intermediate word embeddings, the contextual representation of tokens is obtained (Figure FIGREF17 ). Finally, a CRF layer labels the sequence of these contextual representations. In our experiments, we used Guillaume Genthial's implementation of the algorithm. We set the size of character-based biLSTM to 100 and the size of second biLSTM network to 300."
+    ]
+  }
+]

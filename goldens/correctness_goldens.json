@@ -1,0 +1,87 @@
+[
+ 
+  {
+    "id": "C002",
+    "difficulty": "easy",
+    "paper_id": "1810.08699",
+    "question": "In the pioNER paper on Armenian Named Entity Recognition, what is the source of the manually annotated news sentences?",
+    "ideal_answer": "The manually annotated dataset of 2,566 sentences (53,453 tokens) was selected from over 250 news texts from ilur.am."
+  },
+  {
+    "id": "C003",
+    "difficulty": "easy",
+    "paper_id": "1609.00425",
+    "question": "In 'Identifying Dogmatism in Social Media: Signals and Models', which Reddit topics and subreddits were sampled for the training dataset?",
+    "ideal_answer": "The training dataset sampled 1,000 posts each from the politics, business, science, and AskReddit subreddits, plus 1,000 additional posts from the Reddit frontpage."
+  },
+  {
+    "id": "C004",
+    "difficulty": "easy",
+    "paper_id": "1912.01214",
+    "question": "In 'Cross-lingual Pre-training Based Transfer for Zero-shot Neural Machine Translation', which two public datasets did the authors experiment with?",
+    "ideal_answer": "The authors evaluated their approaches on two public datasets: Europarl and MultiUN."
+  },
+  {
+    "id": "C005",
+    "difficulty": "easy",
+    "paper_id": "1706.01678",
+    "question": "In 'Text Summarization using Abstract Meaning Representation', which two datasets were used for the summarization task?",
+    "ideal_answer": "The paper used two datasets: the proxy report section of AMR Bank and CNN-Dailymail."
+  },
+  {
+    "id": "C006",
+    "difficulty": "medium",
+    "paper_id": "1908.10084",
+    "question": "In Sentence-BERT, what evaluation metric is used for the Semantic Textual Similarity (STS) tasks and why was Pearson correlation rejected?",
+    "ideal_answer": "For STS tasks, SBERT evaluates using Spearman's rank correlation between the cosine similarity of the sentence embeddings and the gold labels, because prior work showed Pearson correlation is badly suited for STS."
+  },
+  {
+    "id": "C007",
+    "difficulty": "medium",
+    "paper_id": "2003.03106",
+    "question": "In 'Sensitive Data Detection and Classification in Spanish Clinical Text: Experiments with BERT', does BERT reach the best performance among all compared algorithms, and how does it compare to NLNDE?",
+    "ideal_answer": "No. BERT does not outperform the NLNDE shared-task winning models (neither domain-independent S2 nor domain-dependent S3), remaining 0.3 F1-score points behind, though BERT outperforms the CRF and spaCy classifiers thanks to higher recall."
+  },
+  {
+    "id": "C008",
+    "difficulty": "medium",
+    "paper_id": "1910.06592",
+    "question": "In 'FacTweet: Profiling Fake News Twitter Accounts', how are chunks of tweets defined and which subset of features yielded most of the performance gains?",
+    "ideal_answer": "Tweets from an account's timeline are sorted chronologically by posting date and split into consecutive sequences (chunks) labeled with the account's class, with chunk size 20 working best. Ablation results show that word embeddings, style, and morality features contribute most of the performance gains."
+  },
+  {
+    "id": "C009",
+    "difficulty": "medium",
+    "paper_id": "2002.03407",
+    "question": "In 'Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis', who performed the human evaluation and which model was preferred most often?",
+    "ideal_answer": "20 evaluators recruited from the authors' institution each performed 20 annotations choosing the most readable and coherent summary. The PG-net model pretrained on CNN/DM and tuned on student reflections was selected most often (49% for CS and 41% for Stat2015)."
+  },
+  {
+    "id": "C011",
+    "difficulty": "hard",
+    "paper_id": "1908.10084",
+    "question": "In the Sentence-BERT paper, what seven SentEval transfer learning tasks are evaluated and what classification task does each dataset represent?",
+    "ideal_answer": "SBERT is evaluated on seven SentEval tasks: MR (five-star movie review sentiment prediction), CR (customer product review sentiment), SUBJ (subjectivity prediction on movie reviews and plot summaries), MPQA (phrase-level opinion polarity from newswire), SST (Stanford Sentiment Treebank binary sentiment), TREC (fine-grained question-type classification), and MRPC (Microsoft Research Paraphrase Corpus paraphrase detection)."
+  },
+  {
+    "id": "C012",
+    "difficulty": "hard",
+    "paper_id": "1904.09535",
+    "question": "In 'NeuronBlocks: Building Your NLP DNN Models Like Playing Lego', what are the four major categories of neural network modules in Block Zoo and what components or metrics belong to each?",
+    "ideal_answer": "Block Zoo has four functional categories: (1) Embedding Layer (word/character embeddings and handcrafted features like POS tagging), (2) Neural Network Layers (RNN, CNN, QRNN, Transformer, Highway network, Encoder-Decoder, attention layers such as Linear/Bi-linear/Full/Bidirectional attention flow, and regularization like Dropout, Layer Norm, and Batch Norm), (3) Loss Function (PyTorch built-in losses plus Focal Loss), and (4) Metrics (AUC, Accuracy, Precision/Recall, F1 for classification; F1/Accuracy for sequence labeling; MSE/RMSE for knowledge distillation; ExactMatch/F1 for MRC)."
+  },
+  {
+    "id": "C014",
+    "difficulty": "hard",
+    "paper_id": "1902.09666",
+    "question": "In 'Predicting the Type and Target of Offensive Posts in Social Media' (OLID), how is the three-level hierarchical annotation scheme organized and what subcategories are defined under Levels B and C?",
+    "ideal_answer": "OLID has a three-level annotation scheme: Level A distinguishes offensive (OFF) from non-offensive (NOT) tweets; Level B categorizes offense type into Targeted Insult (TIN—insults/threats toward an individual, group, or other) and Untargeted (UNT—general non-targeted profanity/swearing); and Level C identifies the target as Individual (IND—cyberbullying against a person), Group (GRP—hate speech against a group defined by ethnicity, gender, sexual orientation, political affiliation, or religion), or Other (OTH—organizations, events, situations, or issues)."
+  },
+  {
+    "id": "C015",
+    "difficulty": "hard",
+    "paper_id": "1810.08699",
+    "question": "In the pioNER paper on Armenian Named Entity Recognition, which three NER models were evaluated and how does each model construct token representations?",
+    "ideal_answer": "The paper evaluated Stanford NER (a CRF classifier using lexical and contextual features like character n-grams up to length 6, word shape, and adjacent words), spaCy 2.0 (a CNN-based transition parser computing Bloom embeddings from lowercase, prefix, suffix, and shape features plus residual CNN context and GloVe embeddings), and a BiLSTM-CRF recurrent model (concatenating 100-dim character-level BiLSTM embeddings with distributional word vectors, passing them through a 300-dim token BiLSTM and a CRF top layer)."
+  }
+]

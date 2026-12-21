@@ -1,0 +1,29 @@
+[
+  {
+    "id": "syn_001",
+    "paper_id": "1908.10084",
+    "section": "Evaluation - Semantic Textual Similarity",
+    "difficulty": "easy",
+    "query": "How long does it take to fine-tune Sentence-BERT on pre-trained BERT or RoBERTa?",
+    "ideal_answer": "SBERT can be fine-tuned in less than 20 minutes while outperforming comparable sentence embedding methods.",
+    "source": "1908.10084 | Evaluation - Semantic Textual Similarity"
+  },
+  {
+    "id": "syn_002",
+    "paper_id": "1904.09535",
+    "section": "Block Zoo",
+    "difficulty": "hard",
+    "query": "What four functional categories organize neural network components in NeuronBlocks' Block Zoo?",
+    "ideal_answer": "Block Zoo organizes components into Embedding Layer, Neural Network Layers, Loss Function, and Metrics.",
+    "source": "1904.09535 | Block Zoo"
+  },
+  {
+    "id": "syn_003",
+    "paper_id": "1902.09666",
+    "section": "Hierarchically Modelling Offensive Content",
+    "difficulty": "hard",
+    "query": "How do Levels A, B, and C work together in the OLID offensive language annotation hierarchy?",
+    "ideal_answer": "Level A detects offensive vs. non-offensive tweets (OFF/NOT), Level B classifies offense type as targeted insult (TIN) or untargeted profanity (UNT), and Level C identifies the target as individual (IND), group (GRP), or other (OTH).",
+    "source": "1902.09666 | Hierarchically Modelling Offensive Content"
+  }
+]

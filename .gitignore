@@ -1,0 +1,38 @@
+# ---- secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- generated vector store & dumps ----
+chroma_store/
+chroma_store_hf/
+chroma_store_nvidia/
+chroma_db/
+chunks_dump.json
+goldens/generated/
+
+# ---- DeepEval config, cache, telemetry ----
+.deepeval/
+.deepeval
+.deepeval-cache.json
+.deepeval_telemetry.txt
+temp_test_run_data.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- uv / virtual env ----
+.venv/
+venv/
+
+# ---- model / HF caches ----
+.cache/
+
+# ---- OS / editor noise ----
+.DS_Store
+.idea/
+.vscode/

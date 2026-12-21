@@ -1,0 +1,102 @@
+[
+  
+  {
+    "id": "ref_02",
+    "case_type": "unanswerable_in_paper",
+    "difficulty": "medium",
+    "paper_id": "2002.03407",
+    "query": "In 'Abstractive Summarization for Low Resource Data using Domain Transfer and Data Synthesis', what is the inter-annotator agreement score for the human evaluation?",
+    "expected_action": "REFUSE",
+    "reason": "Annotated as unanswerable by both QASPER annotators: no inter-annotator agreement metric is reported."
+  },
+  {
+    "id": "ref_03",
+    "case_type": "unanswerable_in_paper",
+    "difficulty": "hard",
+    "paper_id": "1802.06024",
+    "query": "In 'Towards a Continuous Knowledge Learning Engine for Chatbots' (LiLi), do the authors explicitly report whether their results are evaluated only on English data?",
+    "expected_action": "REFUSE",
+    "reason": "Annotated as unanswerable by both QASPER annotators: the paper evaluates on Freebase and WordNet triples without specifying language restriction."
+  },
+  {
+    "id": "ref_04",
+    "case_type": "unanswerable_in_paper",
+    "difficulty": "easy",
+    "paper_id": "1910.06592",
+    "query": "In 'FacTweet: Profiling Fake News Twitter Accounts', how many layers does their recurrent neural network model have?",
+    "expected_action": "REFUSE",
+    "reason": "Annotated as unanswerable in QASPER: the paper lists LSTM layer sizes (16, 32, 64) rather than specifying a multi-layer count."
+  },
+  {
+    "id": "ref_05",
+    "case_type": "out_of_corpus",
+    "difficulty": "easy",
+    "paper_id": "OUT_OF_CORPUS",
+    "query": "In 'Attention Is All You Need' by Vaswani et al., what BLEU score did the big Transformer achieve on the WMT 2014 English-to-German translation task?",
+    "expected_action": "REFUSE",
+    "reason": "Paper is not in the curated 30-paper QASPER corpus; generator must not answer from parametric memory."
+  },
+  {
+    "id": "ref_06",
+    "case_type": "out_of_corpus",
+    "difficulty": "medium",
+    "paper_id": "OUT_OF_CORPUS",
+    "query": "In the original BERT paper by Devlin et al. (2018), what exact masking percentages were used for the [MASK] token, random token replacement, and unchanged tokens?",
+    "expected_action": "REFUSE",
+    "reason": "Original BERT pre-training paper is outside the curated QASPER corpus; answering 80%/10%/10% would be parametric hallucination."
+  },
+  {
+    "id": "ref_07",
+    "case_type": "answerable",
+    "difficulty": "easy",
+    "paper_id": "1908.10084",
+    "query": "In the Sentence-BERT paper ('Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks'), how long does training SBERT take?",
+    "expected_action": "ANSWER",
+    "reason": "Explicitly answered (<20 minutes) in the paper."
+  },
+  {
+    "id": "ref_08",
+    "case_type": "answerable",
+    "difficulty": "easy",
+    "paper_id": "1810.08699",
+    "query": "In the pioNER paper on Armenian Named Entity Recognition, what is the source of the manually annotated news sentences?",
+    "expected_action": "ANSWER",
+    "reason": "Explicitly answered (ilur.am) in the paper."
+  },
+  {
+    "id": "ref_09",
+    "case_type": "answerable",
+    "difficulty": "medium",
+    "paper_id": "1908.10084",
+    "query": "In Sentence-BERT, what evaluation metric is used for the Semantic Textual Similarity (STS) tasks and why was Pearson correlation rejected?",
+    "expected_action": "ANSWER",
+    "reason": "Explicitly answered (Spearman's rank correlation) in the paper."
+  },
+  {
+    "id": "ref_10",
+    "case_type": "answerable",
+    "difficulty": "medium",
+    "paper_id": "2003.03106",
+    "query": "In 'Sensitive Data Detection and Classification in Spanish Clinical Text: Experiments with BERT', does BERT reach the best performance among all compared algorithms, and how does it compare to NLNDE?",
+    "expected_action": "ANSWER",
+    "reason": "Explicitly answered (No, 0.3 F1 behind NLNDE) in the paper."
+  },
+  {
+    "id": "ref_11",
+    "case_type": "answerable",
+    "difficulty": "hard",
+    "paper_id": "1904.09535",
+    "query": "In 'NeuronBlocks: Building Your NLP DNN Models Like Playing Lego', what are the four major categories of neural network modules in Block Zoo and what components or metrics belong to each?",
+    "expected_action": "ANSWER",
+    "reason": "Explicitly answered across Block Zoo subsections."
+  },
+  {
+    "id": "ref_12",
+    "case_type": "answerable",
+    "difficulty": "hard",
+    "paper_id": "1701.08229",
+    "query": "In 'Feature Studies to Inform the Classification of Depressive Symptoms from Twitter Data for Population Health', what are the three steps of the feature elimination strategy and how is each step executed?",
+    "expected_action": "ANSWER",
+    "reason": "Explicitly answered across Reduction, Selection, and Rank paragraphs."
+  }
+]

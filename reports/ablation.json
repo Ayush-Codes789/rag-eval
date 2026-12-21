@@ -1,0 +1,54 @@
+[
+  {
+    "config": "BM25 only",
+    "key": "bm25",
+    "recall_at_k": 0.5833,
+    "mrr": 0.6667,
+    "paper_hit_rate": 1.0,
+    "easy_recall": 0.8,
+    "medium_recall": 0.5,
+    "hard_recall": 0.45,
+    "p95_retrieval_ms": 12.3,
+    "retrieval_misses": 4,
+    "rerank_drops": 0
+  },
+  {
+    "config": "Dense only (Chroma)",
+    "key": "dense",
+    "recall_at_k": 0.5333,
+    "mrr": 0.4889,
+    "paper_hit_rate": 1.0,
+    "easy_recall": 0.6,
+    "medium_recall": 0.5,
+    "hard_recall": 0.5,
+    "p95_retrieval_ms": 60.3,
+    "retrieval_misses": 5,
+    "rerank_drops": 0
+  },
+  {
+    "config": "Hybrid (BM25 + Dense + RRF)",
+    "key": "hybrid_rrf",
+    "recall_at_k": 0.6833,
+    "mrr": 0.5522,
+    "paper_hit_rate": 1.0,
+    "easy_recall": 0.8,
+    "medium_recall": 0.7,
+    "hard_recall": 0.55,
+    "p95_retrieval_ms": 41.7,
+    "retrieval_misses": 2,
+    "rerank_drops": 0
+  },
+  {
+    "config": "Hybrid + Cross-Encoder",
+    "key": "hybrid_rerank",
+    "recall_at_k": 0.8111,
+    "mrr": 0.7856,
+    "paper_hit_rate": 1.0,
+    "easy_recall": 1.0,
+    "medium_recall": 0.7667,
+    "hard_recall": 0.6667,
+    "p95_retrieval_ms": 730.3,
+    "retrieval_misses": 0,
+    "rerank_drops": 0
+  }
+]

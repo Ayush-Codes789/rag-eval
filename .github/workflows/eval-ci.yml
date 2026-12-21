@@ -1,0 +1,59 @@
+name: Eval Regression Gate
+
+on:
+  pull_request:
+    branches: [main, master]
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      run_llm_evals:
+        description: "Run paid LLM-judge DeepEval suite + compare gate (requires OPENAI_API_KEY secret)"
+        required: false
+        default: "false"
+
+jobs:
+  deterministic-checks:
+    name: Unit Tests & Offline IR Smoke
+    runs-on: ubuntu-latest
+    env:
+      LANGSMITH_TRACING: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Set up Python
+        run: uv python install 3.13
+      - name: Install dependencies
+        run: uv sync
+      - name: Run unit tests (corpus, RRF, golden schema, compare gate, failure taxonomy)
+        run: uv run pytest -v
+      - name: Run deterministic BM25 IR ablation & failure breakdown
+        run: |
+          uv run python -m evals.eval_ablation --modes bm25
+          uv run python -m evals.failure_analysis --mode bm25
+
+  llm-regression-gate:
+    name: DeepEval Quality & Safety Gate
+    needs: deterministic-checks
+    if: ${{ vars.ENABLE_LLM_EVAL_CI == 'true' || github.event.inputs.run_llm_evals == 'true' }}
+    runs-on: ubuntu-latest
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}
+      LANGSMITH_TRACING: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Set up Python
+        run: uv python install 3.13
+      - name: Install dependencies
+        run: uv sync
+      - name: Run eval suite snapshot (candidate)
+        run: uv run python -m evals.run_suite --skip-ops --out baselines/candidate.json --label "ci-${{ github.sha }}"
+      - name: Compare candidate against baseline (PASS=0, FAIL=1, REVIEW=2)
+        run: |
+          if [ -f baselines/baseline.json ]; then
+            uv run python -m evals.compare --baseline baselines/baseline.json --candidate baselines/candidate.json
+          else
+            echo "No baselines/baseline.json committed yet; skipping diff."
+          fi
