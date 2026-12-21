@@ -2,7 +2,7 @@
 
 [![Eval Regression Gate](https://github.com/Ayush-Codes789/rag-eval/actions/workflows/eval-ci.yml/badge.svg)](https://github.com/Ayush-Codes789/rag-eval/actions/workflows/eval-ci.yml)
 
-A reusable RAG evaluation, guardrail, and CI regression-gating workbench built in the style of [`campusx-official/rag-eval-deepeval`](https://github.com/campusx-official/rag-eval-deepeval), grounded on the **`allenai/qasper`** scientific NLP papers dataset.
+
 
 > **CI status:** [`.github/workflows/eval-ci.yml`](.github/workflows/eval-ci.yml) runs `pytest`, offline BM25 retrieval ablation, and failure taxonomy checks on every push/PR, and triggers the full DeepEval quality/safety regression gate (`evals.compare`) when `OPENAI_API_KEY` and `ENABLE_LLM_EVAL_CI=true` are configured.
 
