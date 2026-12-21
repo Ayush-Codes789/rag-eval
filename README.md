@@ -2,8 +2,6 @@
 
 [![Eval Regression Gate](https://github.com/Ayush-Codes789/rag-eval/actions/workflows/eval-ci.yml/badge.svg)](.github/workflows/eval-ci.yml)
 
-A reusable RAG evaluation and regression-gating workbench built in the style of [`campusx-official/rag-eval-deepeval`](https://github.com/campusx-official/rag-eval-deepeval), grounded on the **`allenai/qasper`** scientific NLP papers dataset.
-
 > **CI badge note:** Configured for [`Ayush-Codes789/rag-eval`](https://github.com/Ayush-Codes789/rag-eval). The workflow in [`.github/workflows/eval-ci.yml`](.github/workflows/eval-ci.yml) runs deterministic unit tests + offline IR smoke checks on every push/PR, and gates merges via `evals.compare` when `OPENAI_API_KEY` and `ENABLE_LLM_EVAL_CI=true` are configured.
 
 ---
